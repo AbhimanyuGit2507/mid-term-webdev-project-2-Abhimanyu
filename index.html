@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Page Title</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" type="text/css" media="screen" href="style.css" />
+  </head>
+  <body>
+    <div class="main">
+      <div class="ListArea">
+        <h1>Add Task</h1>
+        <div class="inputSection">
+          <input
+            class="taskInput"
+            type="text"
+            id="taskInput"
+            placeholder="Task Title"
+          />
+          <div class="row">
+            <input class="dateInput" type="date" />
+            <input class="timeInput" type="time" />
+          </div>
+
+          <div class="row">
+            <button class="addButton">Add</button>
+            <button class="starToggle">★</button>
+          </div>
+        </div>
+
+        <div class="seperator"></div>
+
+        <div class="taskListDiv">
+          <h1>My Todo List</h1>
+          <ul class="taskList"></ul>
+
+          <h3>Completed</h3>
+          <ul class="completedList"></ul>
+        </div>
+
+        <!-- <div class="Page-Nav-Div">
+          <button class="prevButton">Prev</button>
+          <span class="pageNo">Page 1</span>
+          <button class="nextButton">Next</button>
+        </div> -->
+      </div>
+
+      <div class="InfoArea">
+        <h1 class="EditHeader">Edit Task</h1>
+        <div class="EditSection">
+          <input class="editInput" type="text" placeholder="Edit Name" />
+          <input class="editDate" type="date" />
+          <input class="editTime" type="time" />
+          <button class="saveButton">Save Changes</button>
+        </div>
+      </div>
+    </div>
+    <div class="alarmPopup" id="alarmPopup">
+      <p id="alarmText"></p>
+      <button id="stopAlarm">Mark complete</button>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>

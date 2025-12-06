@@ -1,0 +1,202 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial;
+  background: whitesmoke;
+}
+
+.ListArea {
+  width: 420px;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.ListArea h1 {
+  font-size: 20px;
+  margin: 0 0 15px 0;
+  text-align: center;
+}
+
+.inputSection {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.taskInput {
+  width: 95%;
+  padding: 10px;
+  border: 1px solid silver;
+  border-radius: 5px;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+}
+
+.dateInput,
+.timeInput {
+  width: 50%;
+  padding: 10px;
+  border: 1px solid silver;
+  border-radius: 5px;
+}
+
+.addButton {
+  width: 80%;
+  padding: 10px;
+  border: 1px solid silver;
+  border-radius: 5px;
+  background: lightgreen;
+  cursor: pointer;
+}
+
+.addButton:hover {
+  background: limegreen;
+  color: white;
+}
+
+.starToggle {
+  width: 20%;
+  padding: 10px;
+  border: 1px solid silver;
+  border-radius: 5px;
+  background: white;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.starToggle:hover {
+  background: lightgray;
+}
+
+.seperator {
+  height: 1px;
+  background: lightgray;
+  margin: 20px 0;
+}
+
+.taskListDiv ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.taskListDiv li {
+  padding: 10px;
+  margin-bottom: 10px;
+  background: white;
+  border: 1px solid gainsboro;
+  border-radius: 5px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  cursor: pointer;
+}
+
+.taskListDiv li:hover {
+  background: whitesmoke;
+}
+
+.star {
+  font-size: 18px;
+  color: lightgray;
+  cursor: pointer;
+}
+
+.star.important {
+  color: gold;
+}
+
+.Page-Nav-Div {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.navButton {
+  padding: 10px 15px;
+  background: white;
+  border: 1px solid silver;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.navButton:hover {
+  background: whitesmoke;
+}
+
+.main {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 0;
+  padding: 20px;
+}
+
+.InfoArea {
+  width: 0;
+  overflow: hidden;
+  opacity: 0;
+  padding: 0;
+  border-radius: 0;
+  transition: 0.3s;
+}
+
+.InfoArea.active {
+  width: 220px;
+  padding: 15px;
+  border-radius: 10px;
+  opacity: 1;
+  transform: translateX(0);
+  background: white;
+}
+
+.EditHeader {
+  font-size: 20px;
+  margin: 0 0 15px 0;
+  text-align: center;
+}
+
+.EditSection input {
+  width: 90%;
+  padding: 10px;
+  border: 1px solid silver;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+.saveButton {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid silver;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+.saveButton {
+  background: lightskyblue;
+  cursor: pointer;
+}
+
+.saveButton:hover {
+  background: deepskyblue;
+  color: white;
+}
+
+.ListArea.editing {
+  transform: translateX(10px);
+  transition: 0.3s;
+}
+
+.alarmPopup{
+  position: fixed;
+  top: 30%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  background: white;
+  padding: 20px;
+  border: 1px solid gray;
+  border-radius: 10px;
+  display: none;
+}
